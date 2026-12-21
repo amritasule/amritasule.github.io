@@ -66,28 +66,28 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
 }
 
-/* Color scheme: raspberry pink accent, light and dark */
+/* Color scheme: deep teal accent, light and dark */
 :root {
-  --accent: #c2185b;
-  --accent-hover: #8e0e40;
+  --accent: #00796b;
+  --accent-hover: #004d40;
   --global-bg-color: #fafafa;
-  --global-text-color: #2b2b2b;
-  --global-masthead-link-color: #2b2b2b;
+  --global-text-color: #2b2f33;
+  --global-masthead-link-color: #2b2f33;
   --global-masthead-link-color-hover: var(--accent);
-  --global-border-color: #e3c4d1;
-  --global-footer-bg-color: #f3e4ea;
+  --global-border-color: #b9d9d4;
+  --global-footer-bg-color: #e8f2f0;
 }
 
 html[data-theme="dark"] {
-  --accent: #f06292;
-  --accent-hover: #f8a5c2;
-  --global-bg-color: #1e1e1e;
-  --global-base-color: #1e1e1e;
+  --accent: #4db6ac;
+  --accent-hover: #80cbc4;
+  --global-bg-color: #1d2124;
+  --global-base-color: #1d2124;
   --global-text-color: #ececec;
   --global-masthead-link-color: #ececec;
   --global-masthead-link-color-hover: var(--accent);
-  --global-border-color: #3a2a31;
-  --global-footer-bg-color: #161616;
+  --global-border-color: #2d3d3b;
+  --global-footer-bg-color: #161a1c;
 }
 
 a {
