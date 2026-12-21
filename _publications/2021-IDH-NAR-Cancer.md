@@ -2,7 +2,7 @@
 title: "Targeting IDH1/2 mutant cancers with combinations of ATR and PARP inhibitors"
 collection: publications
 permalink: /publication/2021-IDH-NAR-Cancer
-excerpt: 'Discovery of synergistic DNA repair inhibitor combinations for targeting oncometabolite-producing cancers. [Editor's Choice]'
+excerpt: 'Discovery of synergistic DNA repair inhibitor combinations for targeting oncometabolite-producing cancers. [Editor''s Choice]'
 date: 2021-06-01
 venue: 'NAR Cancer'
 paperurl: 'https://doi.org/10.1093/narcan/zcab018'

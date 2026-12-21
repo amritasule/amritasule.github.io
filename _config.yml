@@ -12,14 +12,11 @@ site_theme               : "air" # Currently available options are "default", "a
 title                    : "Amrita Sule"
 title_separator          : "-"
 name                     : &name "Amrita Sule"
-description              : &description "I am a Research Scientist I in Kristin Ardlie’s group in the Gene Regulation Observatory at the Broad Institute of MIT and Harvard. I joined the Broad in November 2021. My work focuses on the Developmental GTEx project, an extension of the GTEx initiative that aims to understand gene expression similarities and differences across human developmental stages in multiple reference tissues.
-
-During my postdoctoral studies, I was awarded the AACR–AstraZeneca START grant to investigate drug combinations targeting oncometabolite-producing tumors.
-I received my B.Sc. and M.Sc. in Life Sciences from the University of Mumbai, India. I earned my Ph.D. in Molecular Biology and Biochemistry from Virginia Commonwealth University in Kristoffer Valerie’s lab, where my research focused on DNA damage response signaling, particularly the roles of ATM kinase and protein phosphatase 2A in response to ionizing radiation. I then completed a postdoctoral fellowship at Yale University in Ranjit Bindra’s lab, working on identifying combination DNA repair inhibitors and DNA-damaging agents to target solid tumors."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Research Scientist at the Broad Institute of MIT and Harvard working on single-cell and spatial genomics of human development (developmental GTEx)."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : "https://amritasule.github.io" # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "amritasule/amritasule.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
