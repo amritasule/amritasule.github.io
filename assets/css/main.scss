@@ -66,12 +66,50 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
 }
 
+/* Color scheme: deep teal accent, light and dark */
+:root {
+  --accent: #00796b;
+  --accent-hover: #004d40;
+  --global-bg-color: #fafafa;
+  --global-text-color: #2b2f33;
+  --global-masthead-link-color: #2b2f33;
+  --global-masthead-link-color-hover: var(--accent);
+  --global-border-color: #b9d9d4;
+  --global-footer-bg-color: #e8f2f0;
+}
+
+html[data-theme="dark"] {
+  --accent: #4db6ac;
+  --accent-hover: #80cbc4;
+  --global-bg-color: #1d2124;
+  --global-base-color: #1d2124;
+  --global-text-color: #ececec;
+  --global-masthead-link-color: #ececec;
+  --global-masthead-link-color-hover: var(--accent);
+  --global-border-color: #2d3d3b;
+  --global-footer-bg-color: #161a1c;
+}
+
 a {
-  color: #0066cc !important;
+  color: var(--accent) !important;
 }
 
 a:hover {
-  color: #004499 !important;
+  color: var(--accent-hover) !important;
+}
+
+.masthead {
+  border-bottom: 2px solid var(--accent) !important;
+}
+
+.greedy-nav a:hover {
+  color: var(--accent) !important;
+}
+
+.btn--primary {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
 }
 /* Reduce spacing on publications page */
 .archive__item {
