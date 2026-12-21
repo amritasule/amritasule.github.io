@@ -66,12 +66,50 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
 }
 
+/* Color scheme: raspberry pink accent, light and dark */
+:root {
+  --accent: #c2185b;
+  --accent-hover: #8e0e40;
+  --global-bg-color: #fafafa;
+  --global-text-color: #2b2b2b;
+  --global-masthead-link-color: #2b2b2b;
+  --global-masthead-link-color-hover: var(--accent);
+  --global-border-color: #e3c4d1;
+  --global-footer-bg-color: #f3e4ea;
+}
+
+html[data-theme="dark"] {
+  --accent: #f06292;
+  --accent-hover: #f8a5c2;
+  --global-bg-color: #1e1e1e;
+  --global-base-color: #1e1e1e;
+  --global-text-color: #ececec;
+  --global-masthead-link-color: #ececec;
+  --global-masthead-link-color-hover: var(--accent);
+  --global-border-color: #3a2a31;
+  --global-footer-bg-color: #161616;
+}
+
 a {
-  color: #0066cc !important;
+  color: var(--accent) !important;
 }
 
 a:hover {
-  color: #004499 !important;
+  color: var(--accent-hover) !important;
+}
+
+.masthead {
+  border-bottom: 2px solid var(--accent) !important;
+}
+
+.greedy-nav a:hover {
+  color: var(--accent) !important;
+}
+
+.btn--primary {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
 }
 /* Reduce spacing on publications page */
 .archive__item {
